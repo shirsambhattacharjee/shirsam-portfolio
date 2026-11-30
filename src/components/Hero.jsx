@@ -87,7 +87,7 @@ export const Hero = ({ onOpenResume, onOpenRecruiterScan }) => {
 
             {/* Short Narrative Synthesis */}
             <p className="mt-3 sm:mt-4 text-sm sm:text-base md:text-lg text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
-              Information Technology undergraduate at <strong className="text-slate-900 dark:text-white font-semibold">Jalpaiguri Government Engineering College</strong> (9.14 YGPA).
+              Information Technology undergraduate at <strong className="text-slate-900 dark:text-white font-semibold">Jalpaiguri Government Engineering College</strong> (9.14 SGPA).
               Crafting high-velocity web applications, civic-tech systems, and autonomous AI agents powered by the <span className="text-cyan-600 dark:text-cyan-400 font-medium">MERN stack</span>, <span className="text-indigo-600 dark:text-indigo-400 font-medium">Google Gemini</span>, and <span className="text-violet-600 dark:text-violet-400 font-medium">LangChain</span>.
             </p>
 
@@ -191,7 +191,7 @@ export const Hero = ({ onOpenResume, onOpenRecruiterScan }) => {
                           <p className="text-slate-300 text-[11px] truncate">JGEC '28 · B.Tech IT</p>
                         </div>
                         <div className="px-2 py-1 rounded-lg bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-mono text-[10px] sm:text-[11px] font-bold shrink-0">
-                          9.14 YGPA
+                          9.14 SGPA
                         </div>
                       </div>
 

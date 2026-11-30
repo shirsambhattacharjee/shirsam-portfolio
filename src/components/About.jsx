@@ -44,7 +44,7 @@ export const About = () => {
               <p>
                 I am an aspiring Software Engineer pursuing
                 <strong className="text-slate-900 dark:text-white font-medium"> B.Tech in Information Technology at Jalpaiguri Government Engineering College (JGEC)</strong>,
-                with a current <strong className="text-cyan-600 dark:text-cyan-400 font-semibold">YGPA of 9.14</strong>. My work focuses on building robust full-stack applications and integrating intelligence into software through Generative AI, LLM orchestration, and modern cloud architecture.
+                with a current <strong className="text-cyan-600 dark:text-cyan-400 font-semibold">SGPA of 9.14</strong>. My work focuses on building robust full-stack applications and integrating intelligence into software through Generative AI, LLM orchestration, and modern cloud architecture.
               </p>
 
               <p>

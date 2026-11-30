@@ -85,7 +85,7 @@ export const RecruiterScanModal = ({ isOpen, onClose, onOpenResume }) => {
                 <div className="flex items-center gap-2 text-[11px] font-mono text-slate-500 dark:text-slate-400 mt-1">
                   <span>Class of 2028</span>
                   <span>·</span>
-                  <span className="text-emerald-600 dark:text-emerald-400 font-bold"> 9.14 YGPA</span>
+                  <span className="text-emerald-600 dark:text-emerald-400 font-bold"> 9.14 SGPA</span>
                 </div>
               </div>
             </div>
@@ -124,7 +124,7 @@ export const RecruiterScanModal = ({ isOpen, onClose, onOpenResume }) => {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/50 border border-slate-200 dark:border-slate-800 text-center">
               <span className="text-xl font-bold text-slate-900 dark:text-white">9.14</span>
-              <p className="text-[11px] text-slate-500 dark:text-slate-400">B.Tech IT YGPA</p>
+              <p className="text-[11px] text-slate-500 dark:text-slate-400">B.Tech IT SGPA</p>
             </div>
             <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/50 border border-slate-200 dark:border-slate-800 text-center">
               <span className="text-xl font-bold text-slate-900 dark:text-white">7+</span>

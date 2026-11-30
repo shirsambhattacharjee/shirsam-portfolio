@@ -21,7 +21,7 @@ export const PERSONAL_INFO = {
   stats: [
     { label: 'Projects Built', value: '15+' },
     { label: 'Government Schemes Covered', value: '2,000+' },
-    { label: 'B.Tech IT YGPA', value: '9.14' },
+    { label: 'B.Tech IT SGPA', value: '9.14' },
     { label: 'Hackathon Participation', value: 'BAH 2026' }
   ]
 };
@@ -229,7 +229,7 @@ export const EDUCATION_DATA = [
     degree: 'Bachelor of Technology (B.Tech) – Information Technology',
     period: '2024 – 2028',
     score: '9.14',
-    scoreType: 'YGPA',
+    scoreType: 'SGPA',
     highlights: [
       'Building a strong foundation in programming, problem-solving, and core computer science concepts.',
       'Developing full-stack web applications and AI-powered solutions using modern technologies and APIs.',
