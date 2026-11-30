@@ -19,7 +19,7 @@ export const ResumeModal = ({ isOpen, onClose }) => {
 
   if (!isOpen) return null;
 
-  const pdfUrl = '/Shirsam_Bhattacharjee_Resume3.pdf';
+  const pdfUrl = '/Shirsam_Bhattacharjee_Resume4.pdf';
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6">

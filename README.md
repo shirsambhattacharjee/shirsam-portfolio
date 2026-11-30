@@ -23,7 +23,7 @@ A modern, responsive personal developer portfolio engineered with **React**, **V
 - **Mobile-First Responsive Design:** Adaptive layouts optimized across mobile phones, tablets, and desktops with seamless **Dark & Light Mode** toggling.
 - **Interactive Project Showcase:** Filterable project grid (`Web Dev`, `AI Projects`, `React`, `Learning`) with architectural deep-dive modals, tech stack tags, and live deployment links.
 - **60-Second Recruiter Scan:** Dedicated quick-summary modal tailored for hiring managers to review core skills, education, and top projects at a glance.
-- **Integrated Resume Viewer:** In-browser PDF preview on desktop with mobile-friendly fallback viewing and one-click PDF download (`/Shirsam_Bhattacharjee_Resume3.pdf`).
+- **Integrated Resume Viewer:** In-browser PDF preview on desktop with mobile-friendly fallback viewing and one-click PDF download (`/Shirsam_Bhattacharjee_Resume4.pdf`).
 - **Searchable Tech Stack:** Categorized skill matrix with instant keyword filtering across programming languages, frameworks, databases, and AI tools.
 - **Direct Contact Workflow:** Functional contact form integrated with **Formspree API**, paired with instant one-click copy buttons for email and phone details.
 
@@ -56,7 +56,7 @@ A modern, responsive personal developer portfolio engineered with **React**, **V
 
 ```text
 ├── public/
-│   ├── Shirsam_Bhattacharjee_Resume3.pdf
+│   ├── Shirsam_Bhattacharjee_Resume4.pdf
 │   ├── profile-photo.png
 │   └── assets/
 │       ├── profile.png
